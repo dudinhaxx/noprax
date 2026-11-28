@@ -1,5 +1,18 @@
 [
   {
+    "id": "meninade7anosepicadaporescorpiaoenquantodormianointeriordesp",
+    "titulo": "Menina de 7 anos é picada por escorpião enquanto dormia no interior de SP - G1",
+    "descricao": "Menina de 7 anos é picada por escorpião enquanto dormia no interior de SP  G1",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNX1UzNS13TnROSFBablNnN1Jybi1BVVhPNXJtWEtLbDNOZnpJelNRV0VWaEtkVlc1YkR0b3JxQ2pJa29NbWs3YUZWSEtueFp1bXljam44a1c3d0g2VUpDeVFjT0NIeEVzaGJnWkc5SDYzR1BQMmhudDRuempLSERIZUtVakE5Z2NrTTFhU2lJdndLcXFDdGVybDdsUVNicWxrdXl2b2RnM1JaWEtVb1ltcG5jRjEyaUFHU1FhcFJ6blNaM3lhbWtMNWdKa3hRQzdDbDhCV19CNHd6dktO0gHrAUFVX3lxTFBWTy1DaEVzSmktWDZkV0QxM210MHZfTnNNSHVpMFJxU1RDMDNDVkVoaVhrSHhFa0EzVnpnVHZJdUFqU3pLY3hBTlY4djVfTUo5STk1Q1dyYlVNREIzc05Fc2FmSVRLck5Sb2VtemtoX2lQSnpFNmQ3N2pCaV8zWjlaa1I1WEJWMkY2QVVRRTRrekExYVNiM2NzSDRhb0pRMGQwN2l3ZEs0ZTdtZjJUOXVsd3dkMG1YanR3NmpTanhHYmY3VkQ4Qmo2RkhFd3dvQm9WazEwQ2tURUd3UnVyNjlNcDhZWFRaUlhYU1E?oc=5",
+    "data": "28/11/2026",
+    "tipo": "alerta",
+    "gravidade": "moderada",
+    "fonte": "Google News",
+    "estado": "SP",
+    "cidade": "Não identificada",
+    "termo_busca": "picada escorpião"
+  },
+  {
     "id": "casosdepicadadeescorpiaosobemmaisde24emmariliaeacendemalerta",
     "titulo": "Casos de picada de escorpião sobem mais de 24% em Marília e acendem alerta - G1",
     "descricao": "Casos de picada de escorpião sobem mais de 24% em Marília e acendem alerta  G1",
@@ -310,6 +323,19 @@
     "estado": "Não identificado",
     "cidade": "Não identificada",
     "termo_busca": "picada escorpião"
+  },
+  {
+    "id": "comoevitaraentradadeescorpioesemcasasemusarveneno",
+    "titulo": "Como evitar a entrada de escorpiões em casa sem usar veneno - Revista Oeste",
+    "descricao": "Como evitar a entrada de escorpiões em casa sem usar veneno  Revista Oeste",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUXF4emFPRnNnRk1kaVUtLTJCR1RnS1FSOG5DdjR0b09xc2Zqci1mSXZGaGlEWjlJUEZDeDREOUtjNG5uZE54dk91TmdzN2t0dmZuZlZ4cTM0bl9lMnhJR3A4WUVzOS1hakdBeTJBVmNJd1Q2YllxYkcwSHBXZFZ4NHczd1hqcXRiOHBEMlhXQmVoUklzMlFWM3dJZFVRX19FaFVVWnJrMHhKc00?oc=5",
+    "data": "22/11/2026",
+    "tipo": "alerta",
+    "gravidade": "leve",
+    "fonte": "Google News",
+    "estado": "Não identificado",
+    "cidade": "Não identificada",
+    "termo_busca": "escorpião amarelo"
   },
   {
     "id": "lemeregistra428casosdepicadasdeescorpiaoem2026saibaoquefazereondeencontrarosoroemleme",
@@ -1050,6 +1076,19 @@
     "fonte": "Google News",
     "estado": "DF",
     "cidade": "Não identificada",
+    "termo_busca": "escorpião amarelo"
+  },
+  {
+    "id": "moradordoconjuntoitatiungaencontraquintoescorpiaodentrodecasaepedeprovidenciasdosorgaosdesaudeempatos",
+    "titulo": "Morador do Conjunto Itatiunga encontra quinto escorpião dentro de casa e pede providências dos órgãos de saúde em Patos - Polêmica Patos",
+    "descricao": "Morador do Conjunto Itatiunga encontra quinto escorpião dentro de casa e pede providências dos órgãos de saúde em Patos  Polêmica Patos",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSFp5ZDA1WGRCdENHNF8tTFZ0NERvbVN5LVdaM1FydlFHZFNZMENCdGF4M1BTMzAwZU1Yd09jcVpFcTUyT2hlVTFFeEZSLTN2X0tCNFExSVZ4OWhiX1FlZ09oaWlNSHdaS2FLRjJ6TVpzamlOMXI2UEgybk0yOXpUQkl3SXlkdVNlSEluN085TFhCNUdYSkRCb0ZpdkRhTk82eGJDbzl2RWNndThFZjFac0V4WU5rVkYxUGhwQVFvalRibzRFaVp2RTd1S19FOWJjd185NExpZDJzMGt5RXc3d1c5T1RVbGpsbHZlOGhTY0gyaUh1NW5odUNB?oc=5",
+    "data": "09/11/2026",
+    "tipo": "alerta",
+    "gravidade": "leve",
+    "fonte": "Google News",
+    "estado": "PB",
+    "cidade": "Patos",
     "termo_busca": "escorpião amarelo"
   },
   {
