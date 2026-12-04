@@ -13,6 +13,32 @@
     "termo_busca": "controle de escorpiões"
   },
   {
+    "id": "secretariadasaudefaraaplicacaodevenenocontraescorpiaoamarelonaproximasemana",
+    "titulo": "Secretaria da Saúde fará aplicação de veneno contra escorpião-amarelo na próxima semana - Prefeitura Municipal de Esteio(RS)",
+    "descricao": "Secretaria da Saúde fará aplicação de veneno contra escorpião-amarelo na próxima semana  Prefeitura Municipal de Esteio(RS)",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVndvSEIxQVB6NVdHSnhNQXFJTXlBd2JueWhWc1l1a2NYdEZTV2RUbng2T3BXZE1CVE85ZXpUSHUwOUFkUlQxTU9NTVY4UUJwMEI2bUwzYk9pYVVMN01wbjc2VmN6eHRjYnJ5SjZuc2JFVVE1ekg1Y0VubnNLemlWTFZIQ2dLR1ZLb1NwUUdxVUhibHRGRVZJLWF6bXhkSHhxQmk3ZzBpOUo3N3dxNjV6YVRscEJSNGpxd0NQUlNVRldqU29RdHYtWTVYbXZ5Ukk0M2x0ZF9Yc3U3eTViZGpncmw0Z2tSQ1YyY3RSLWpxMU9WQWx5aERaMndRblJaMFJu?oc=5",
+    "data": "04/12/2026",
+    "tipo": "alerta",
+    "gravidade": "leve",
+    "fonte": "Google News",
+    "estado": "RS",
+    "cidade": "Esteio",
+    "termo_busca": "escorpião amarelo"
+  },
+  {
+    "id": "vigilanciaemsaudeorientamoradoressobreprevencaoecuidadosparaevitarescorpioes",
+    "titulo": "Vigilância em Saúde orienta moradores sobre prevenção e cuidados para evitar escorpiões - Prefeitura Municipal da Estância de Socorro",
+    "descricao": "Vigilância em Saúde orienta moradores sobre prevenção e cuidados para evitar escorpiões  Prefeitura Municipal da Estância de Socorro",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYWR4V1YwdFRCZGFyWjRHYUxPY0hodHZ4Ui1iRFgzSUliWmdWNUNncjNoc0wxVmN1Q09TNl8zd3FUYzRoU01pNmdyTXItdXgydkFYanZZNnB4NE1aNUMzOUs4d1gtdGhSVU81RGZQNENlQkxSMFpLN3phSDdaV252SUswUWtMekhYcmRqZWJPSWhMUDZmbEZ0eXA2VzhZbHQ3V2JVZ25mWXJ6RGlLMlE2VjBHVWgyRFJRVGczdVFBNERqVDM1?oc=5",
+    "data": "04/12/2026",
+    "tipo": "alerta",
+    "gravidade": "leve",
+    "fonte": "Google News",
+    "estado": "SE",
+    "cidade": "Estancia",
+    "termo_busca": "controle de escorpiões"
+  },
+  {
     "id": "existemdoistiposdeescorpioesamarelosnobrasilvejaondeelessurgem",
     "titulo": "Existem dois tipos de escorpiões amarelos no Brasil; veja onde eles surgem - BOL",
     "descricao": "Existem dois tipos de escorpiões amarelos no Brasil; veja onde eles surgem  BOL",
@@ -89,6 +115,19 @@
     "estado": "BA",
     "cidade": "Vitoria Da Conquista",
     "termo_busca": "alerta escorpiões"
+  },
+  {
+    "id": "picadadeescorpiaooquefazerequaissinaisexigematendimentoimediato",
+    "titulo": "Picada de escorpião: o que fazer e quais sinais exigem atendimento imediato - crn1.com.br",
+    "descricao": "Picada de escorpião: o que fazer e quais sinais exigem atendimento imediato  crn1.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM3JpUjI2RjByV05DM1JJVV9nNjB0WkN2ZC1rWS1VM0VwWWZ5RFVaODhVLXBlNllGeHpubk5xT095Y25GVnlMeXRfbmlBZE5qVGk0aHZJaFFPMkw5WFVuV043cTBkQXRyaFRSOHZGVjZodThYRmF1ZDkwZjBmaHJ1bTZpN0JrMHpUSXZTc0NSU2F2bGl0cHl4TkNUamZFaHNRbHhiSk00aEZnQQ?oc=5",
+    "data": "02/12/2026",
+    "tipo": "alerta",
+    "gravidade": "moderada",
+    "fonte": "Google News",
+    "estado": "Não identificado",
+    "cidade": "Não identificada",
+    "termo_busca": "picada de escorpião"
   },
   {
     "id": "escorpiaooquefazeraposumapicadavejapassoapasso",
