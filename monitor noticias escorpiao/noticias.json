@@ -1,5 +1,44 @@
 [
   {
+    "id": "comoidentificarpicadadeescorpiaoemcriancasvejaossinaisdealerta",
+    "titulo": "Como identificar picada de escorpião em crianças? Veja os sinais de alerta - MEON",
+    "descricao": "Como identificar picada de escorpião em crianças? Veja os sinais de alerta  MEON",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbnV3TGlGdUhZM0Fxd0JUby11X3JiQktVTi1NcnZVZm94M01sQWt5emVjcUtwMWpnN3MtSTZZdlRPdXgxY1E5TGwzamRJb1YxM1c3SnpTMWZuWi0ySEduWlgxdnRpcnNpZXRFaklMU2VjTFNYNmJ4ZFdLVk5mZGdoNGxEQzhsYWtvN3RtRGFPV3NxUTVOUFFCcXN5ZC04WHJUbjdmSlVLQUEtbDVDYk51VUhPOUxJYmhQdWFGejVJR1hjZw?oc=5",
+    "data": "07/12/2026",
+    "tipo": "alerta",
+    "gravidade": "moderada",
+    "fonte": "Google News",
+    "estado": "Não identificado",
+    "cidade": "Não identificada",
+    "termo_busca": "picada escorpião"
+  },
+  {
+    "id": "picadadeescorpiaopodeserfatalparacriancasvejacomoidentificarossinaiseoquefazer",
+    "titulo": "Picada de escorpião pode ser fatal para crianças; veja como identificar os sinais e o que fazer - Jornal Correio",
+    "descricao": "Picada de escorpião pode ser fatal para crianças; veja como identificar os sinais e o que fazer  Jornal Correio",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObVgxbWJHclZXcnZ3d3pjN3RMdUlzM3VfOU04RkpYZ281bVhORUpSdkN5RjZoM2dEbVB6RUp3eTJGbmN1RkttQ2R5RE9TM3lxYlE1dkhELUtIQUpFSVpjX0FfbE1CMlBiTTVBZEY2Z1FIM2R3aTV0TlMzbzJOSDg3RkdDUWJDUmdpUWh2WHVjT2xURVFhUnFvak1TcnZFWWRHaVBFZnRZRElaQ2VfRWNEZ3o3VV92aVJ3R1JRQ1o0LWFidkExVGI1WFQ3M2x4QV9vanBQWG1B?oc=5",
+    "data": "07/12/2026",
+    "tipo": "alerta",
+    "gravidade": "grave",
+    "fonte": "Google News",
+    "estado": "Não identificado",
+    "cidade": "Não identificada",
+    "termo_busca": "picada escorpião"
+  },
+  {
+    "id": "bebeepicadoporescorpiaodentrodecasa",
+    "titulo": "Bebê é picado por escorpião dentro de casa - G1",
+    "descricao": "Bebê é picado por escorpião dentro de casa  G1",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM2FvVFlTSk9ubUh0cmJSNzJfMmtXdUx2TEc4cXlHUjFzOXE5WjBqT21kc2ZWcDlZeU9QeW5HNk1nOFE2T0wySVlHOHQ1RjVGMWo3YjVqNkdBTUxUaEZCLXhvZDRFbHBHUlVzaVU3S1AxNk9RV2VhQ3dHdFJ0bmZqLXdZNjVQQ0dON0pEMTFwUlJjTFlNVlNTek5weUc4QdIBrAFBVV95cUxQNmc4d25KanA2UFZadUxjNk93eXhOczZBbWhWSzY3cVhvQTRzUVdnVVFsQnF4OGF1b1IxZXphNTFDMzhZRWZtZzVFYXJTVGR6MDJRMGF3b1RIRUZlbnQwQVdEbWlhX0l5Z2JCUGtzVVFFSHRVbDlnaGVzVTRsdUNQUm1yZFZLZExXZC1EOWVsdFZuQlhSUjlEZFl4cUxXWXYzbk5sU1RYaW85QVUt?oc=5",
+    "data": "07/12/2026",
+    "tipo": "alerta",
+    "gravidade": "leve",
+    "fonte": "Google News",
+    "estado": "Não identificado",
+    "cidade": "Não identificada",
+    "termo_busca": "criança escorpião"
+  },
+  {
     "id": "familiaencontramaisde40filhotesdeescorpiaoemcasaaposcriancaserpicada",
     "titulo": "Família encontra mais de 40 filhotes de escorpião em casa após criança ser picada - O Liberal",
     "descricao": "Família encontra mais de 40 filhotes de escorpião em casa após criança ser picada  O Liberal",
@@ -11,6 +50,19 @@
     "estado": "Não identificado",
     "cidade": "Não identificada",
     "termo_busca": "criança escorpião"
+  },
+  {
+    "id": "lixoacumuladoeescorpioespreocupammoradoresdecondominionoparqueriobranco",
+    "titulo": "Lixo acumulado e escorpiões preocupam moradores de condomínio no Parque Rio Branco - Portal do Val",
+    "descricao": "Lixo acumulado e escorpiões preocupam moradores de condomínio no Parque Rio Branco  Portal do Val",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTBKRFRnQTZaRkRzRlZscG5tUkRuemdwS0NlWEppTDNuaUh4MUdFYmd5eDAxakVuMWp1Y01XWkFJZVJEVC13S3c3clp6X3U5bFV3TWtxMUlzNUFHeEhkQ3diNFNZRmF0S2JhUktRYWVWZzg4Vmc1ZmNQdTFEdUdRWWdGSjVVQ3FEYlpwRVNZRnI0MHkwcnFYRURCeWFNSmFzYnNISm5IMlNnaGtfNjBubXA2WjdISGRlSU9zcWJmZE8?oc=5",
+    "data": "06/12/2026",
+    "tipo": "alerta",
+    "gravidade": "leve",
+    "fonte": "Google News",
+    "estado": "AC",
+    "cidade": "Rio Branco",
+    "termo_busca": "escorpiões prefeitura municipal"
   },
   {
     "id": "vigilanciasanitariaeepidemiologicademontealtorecebecapacitacaosobredengueecontroledeescorpioes",
