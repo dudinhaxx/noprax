@@ -1,5 +1,18 @@
 [
   {
+    "id": "escorpioesinvademcasaseacendemalertanoparana",
+    "titulo": "Escorpiões invadem casas e acendem alerta no Paraná - G1",
+    "descricao": "Escorpiões invadem casas e acendem alerta no Paraná  G1",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLVhBaU9hZ1FjRVVrZW9sdWZaRHNiVFJUV0FQLUNvSjN6ZjZCaml4a0NBdlVWZ04tcnktRkNBNzg0cnVsbFN2Rk1BNnNlOU1BS2VNSmJlNXpjSVM1Ml9TSExjM0JOOUFpak1yd1FEZ21HaVZMTV8xZ0ZiSGZJX18tX05XRW1MdHJqaE9yd1dxcXNaLUZBVFVHZ21IalFYZEV1RnZwd21UMGZyRGhVVG5QQlBzUzZoaWdacmVoNERQX3JqNEhoNldjNVlydjBiY1lCM1BKdkdEM1ZzMVRvYkxPdWgtaVlWYi0zSFHSAeoBQVVfeXFMTi1YQWlPYWdRY0VVa2VvbHVmWkRzYlRSVFdBUC1Db0ozemY2QmppeGtDQXZVVmdOLXJ5LUZDQTc4NHJ1bGxTdkZNQTZzZTlNQUtlTUpiZTV6Y0lTNTJfU0hMYzNCTjlBaWpNcndRRGdtR2lWTE1fMWdGYkhmSV9fLV9OV0VtTHRyamhPcndXcXFzWi1GQVRVR2dtSGpRWGRFdUZ2cHdtVDBmckRoVVRuUEJQc1M2aGlnWnJlaDREUF9yajRIaDZXYzVZcnYwYmNZQjNQSnZHRDNWczFUb2JMT3VoLWlZVmItM0hR?oc=5",
+    "data": "08/12/2026",
+    "tipo": "alerta",
+    "gravidade": "leve",
+    "fonte": "Google News",
+    "estado": "RN",
+    "cidade": "Parana",
+    "termo_busca": "alerta escorpiões"
+  },
+  {
     "id": "comoidentificarpicadadeescorpiaoemcriancasvejaossinaisdealerta",
     "titulo": "Como identificar picada de escorpião em crianças? Veja os sinais de alerta - MEON",
     "descricao": "Como identificar picada de escorpião em crianças? Veja os sinais de alerta  MEON",
@@ -232,6 +245,19 @@
     "estado": "AL",
     "cidade": "Penedo",
     "termo_busca": "picada escorpião"
+  },
+  {
+    "id": "paraibaregistra127milacidentescomanimaispeconhentosem2026escorpioeslideramocorrencias",
+    "titulo": "Paraíba registra 12,7 mil acidentes com animais peçonhentos em 2026; escorpiões lideram ocorrências - G1",
+    "descricao": "Paraíba registra 12,7 mil acidentes com animais peçonhentos em 2026; escorpiões lideram ocorrências  G1",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRzhId0lmdUV1dXBuRThlOVM5R0s2S0ZxRXlqa05sNUl0Sjhzc1E3MlM1Y0VVRExlcEE0bmF4RDdpaGoyWDFkUzYwZGZSc3VGOF9ERFdTNnhudktBUXRGLWwyMUNQZnBTX0ZCZVhoZC0wVGtpWjBTVzhHVlBtcmFiMmZrbkVOdktteDFOTWh2Nno0dTFKVEhQVDJ2SmxyOGs5bFE5Z25ISlE1Y3hDVFJ2UjROZVVQR0FFWUN5UU91M3Q1NnlGMTcwNnhTclFCN1dJSXk4QzgxQnFOaXB6QlE5Q0FZcFNzWGYzdHfSAfgBQVVfeXFMTkFUYjdib0x4OXBRaHk3b2NIQl9rVWNXM3MzOVM4LUdrRzg1Nl95VDFBQTZabjJYaF8wUGNKZUlNWDZvVG11b3F0MF9MZW5LdTFfSS15OGh4anpNMnJjTzl0VTN0blVnRGZQa3lIeWFIZnQxT2Rjdm1XMHlVSy1NVUVCUEVWQ0JhVTZLanREdW1jd3RqSS1QT2VTaWU3QTZXdVFpQTBON2llMTd4czNvSmk0dGV0VlUzblpMR20tbVJtbXJULXBoWEJ0ek1RQ0l6TUNqaFpYT0U1SEtJLWxTRlB4TkVkWXZGbFNibk1YX0E2R0ZyejRYQzM?oc=5",
+    "data": "01/12/2026",
+    "tipo": "alerta",
+    "gravidade": "moderada",
+    "fonte": "Google News",
+    "estado": "PB",
+    "cidade": "Não identificada",
+    "termo_busca": "escorpiões Brasil"
   },
   {
     "id": "picadadeescorpiaoexigeatendimentorapidoeatencaoaossintomas",
