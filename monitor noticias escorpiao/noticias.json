@@ -1,5 +1,31 @@
 [
   {
+    "id": "aranhaseescorpioesdeterrenodaprefeituradecotiainvademcasasnagranjaviana",
+    "titulo": "Aranhas e escorpiões de terreno da Prefeitura de Cotia invadem casas na Granja Viana - Jornal Cotia Agora",
+    "descricao": "Aranhas e escorpiões de terreno da Prefeitura de Cotia invadem casas na Granja Viana  Jornal Cotia Agora",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeHpWTERFdnJpakdVWnhDeUJjQzE0cjBnQlpaeHhhY05OR0xzWW1wNElRWVBBY0pvSzBBZVFTT1Y4R0pEekstbXhodmRmVmw3cEt0WVM5ME9mS25zdVUwOFFfZlZSVmJta0xVWng0eFZkdFNManZsTWhDUkhzSjVDUlc1SVAtTGJhM0RfWUNoUGcxMDhxMmVSU1JER3k2UTNkV0xvYk9QZFJmc1FtdWoxLW1idUJOMHN4?oc=5",
+    "data": "09/12/2026",
+    "tipo": "alerta",
+    "gravidade": "leve",
+    "fonte": "Google News",
+    "estado": "Não identificado",
+    "cidade": "Não identificada",
+    "termo_busca": "prefeitura escorpião"
+  },
+  {
+    "id": "saudeaplicavenenocontraescorpioesemviasdocentro",
+    "titulo": "Saúde aplica veneno contra escorpiões em vias do Centro - Prefeitura Municipal de Esteio(RS)",
+    "descricao": "Saúde aplica veneno contra escorpiões em vias do Centro  Prefeitura Municipal de Esteio(RS)",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOEJUMFdjOXN6UXYzWXdWVklRRkd4cXk2aXVUTlFLZzFVTU02UUZuOFNqQ0toRDF0S1FUdlRtdm9PSjhTczZDTUhIMVpja0JJYkkxSzMyMGowWEFTNnc3MGFrTGtJS2JBbzNMSjlPMS02WVMtQXZ1Y2lxV0pLWk1WZGI0NVM2LVVpU2pSbjhpMmVnQmg1TGFJVXZ6d3lhRjVwcGRkMHloUWs5dzNHUm1vYTQ5Vjhzb1RWS1Nn?oc=5",
+    "data": "09/12/2026",
+    "tipo": "alerta",
+    "gravidade": "leve",
+    "fonte": "Google News",
+    "estado": "RS",
+    "cidade": "Esteio",
+    "termo_busca": "escorpiões prefeitura municipal"
+  },
+  {
     "id": "escorpioesinvademcasaseacendemalertanoparana",
     "titulo": "Escorpiões invadem casas e acendem alerta no Paraná - G1",
     "descricao": "Escorpiões invadem casas e acendem alerta no Paraná  G1",
@@ -11,6 +37,19 @@
     "estado": "RN",
     "cidade": "Parana",
     "termo_busca": "alerta escorpiões"
+  },
+  {
+    "id": "veraochegandoespecialistasensinamaevitardengueeescorpioesemcasa",
+    "titulo": "Verão chegando: especialistas ensinam a evitar dengue e escorpiões em casa - Saúde em Dia",
+    "descricao": "Verão chegando: especialistas ensinam a evitar dengue e escorpiões em casa  Saúde em Dia",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQlJtQ0FtaG9TdUM5WWJnU2tNZ0R1ZVhwd2pJSG13ZmJrS3BjS2I0aExaTktlRUZWZno3bm5ZUnV3cnJjS19KT2tKbjVLVmJkMmtJY3hHVlRuMGFyaXhHZ2k2ZEdOaUhDMUtJT19UcEJUNWdUcGVSMWl1QzRHejFvUUlaNVl4V2lqYzBDM1gzX3U3WUNhYXN6YldIVVg4OFQ4WG1FalVfcGZqR1RzZ1lyd0RiVnM0SU1rRHfSAboBQVVfeXFMUEJSbUNBbWhvU3VDOVliZ1NrTWdEdWVYcHdqSUhtd2Zia0twY0tiNGhMWk5LZUVGVmZ6N25uWVJ1d3JyY0tfSk9rSm41S1ZiZDJrSWN4R1ZUbjBhcml4R2dpNmRHTmlIQzFLSU9fVHBCVDVnVHBlUjFpdUM0R3oxb1FJWjVZeFdpamMwQzNYM191N1lDYWFzemJXSFVYODhUOFhtRWpVX3BmakdUc2dZcndEYlZzNElNa0R3?oc=5",
+    "data": "08/12/2026",
+    "tipo": "alerta",
+    "gravidade": "leve",
+    "fonte": "Google News",
+    "estado": "Não identificado",
+    "cidade": "Não identificada",
+    "termo_busca": "prevenção escorpiões"
   },
   {
     "id": "comoidentificarpicadadeescorpiaoemcriancasvejaossinaisdealerta",
@@ -76,6 +115,19 @@
     "estado": "AC",
     "cidade": "Rio Branco",
     "termo_busca": "escorpiões prefeitura municipal"
+  },
+  {
+    "id": "saudedesumarealertaparaaumentodeescorpioesnoperiodochuvoso",
+    "titulo": "Saúde de Sumaré alerta para aumento de escorpiões no período chuvoso - Portal Atualidade",
+    "descricao": "Saúde de Sumaré alerta para aumento de escorpiões no período chuvoso  Portal Atualidade",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTEJ0Y3VUYTd4Q2pFRGM2eGtXQU5pUzJBLWdSUlppZ0dzNDBnWnBueXNudkV1b3BpZFEtQXJPYk9MNkRlWXlvUDVITVo3aTZMUExLRkxIbERVWWhQaWJOamlJVUE0OUEzalZHZktDTXE4dk85aWVwa1M3b0tkTHR1SDNJYzQ2TXhOMTFzMVZJSEdneXdqVmpPVnU5NDRiSEZHU3h0b0t1cXdWOVIySzdQQg?oc=5",
+    "data": "05/12/2026",
+    "tipo": "alerta",
+    "gravidade": "leve",
+    "fonte": "Google News",
+    "estado": "Não identificado",
+    "cidade": "Não identificada",
+    "termo_busca": "alerta escorpiões"
   },
   {
     "id": "vigilanciasanitariaeepidemiologicademontealtorecebecapacitacaosobredengueecontroledeescorpioes",
@@ -1662,6 +1714,19 @@
     "estado": "PR",
     "cidade": "Não identificada",
     "termo_busca": "prevenção escorpiões"
+  },
+  {
+    "id": "paranavairegistra304acidentescomescorpioesereforcaalertaapopulacao",
+    "titulo": "Paranavaí registra 304 acidentes com escorpiões e reforça alerta à população - Portal da Cidade - Paranavaí / PR",
+    "descricao": "Paranavaí registra 304 acidentes com escorpiões e reforça alerta à população  Portal da Cidade - Paranavaí / PR",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYW1sT01DRXU4QnJIeXkxdm50QlU0ajdKWVlwRGhrNHdYQjBMdUpCNDAtSF81RTFpMDA0RVlxWVFJYU9QbHNVZU1Mb29mQjlKZDg5LV9scDd3S19NTzlsQ2Nvc1pfOTFDMlV1Z1ptdFA5X05nYmpiQmVKZWVIZnYyWlZGcWE4bjNHSzNhUkI5SDdPZ0xKT2pLZE1FemVmTjA0R0lDYWNXVHR4T294b001N0RjWHNGOW1ZV0hzWnJrYUNFaXhQWThDMkpiNnA2QQ?oc=5",
+    "data": "06/11/2026",
+    "tipo": "alerta",
+    "gravidade": "moderada",
+    "fonte": "Google News",
+    "estado": "PR",
+    "cidade": "Não identificada",
+    "termo_busca": "alerta escorpiões"
   },
   {
     "id": "criancade6anosepicadaporescorpiaoemescolamunicipaldesorocaba",
