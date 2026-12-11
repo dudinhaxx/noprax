@@ -1,5 +1,31 @@
 [
   {
+    "id": "unitaulancalivrosobreoavancodosescorpioesnascidadeseasformasdeprevencao",
+    "titulo": "Unitau lança livro sobre o avanço dos escorpiões nas cidades e as formas de prevenção - MEON",
+    "descricao": "Unitau lança livro sobre o avanço dos escorpiões nas cidades e as formas de prevenção  MEON",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVk1PZjUxWWxsNUZDVnVHMzlHR2lBT1JiMGhwT1dDdzZwZ2hZb3JlTWdpQ0paaWd2T0hTWGIyaGRMZlpzREVWNnRUanFGVGJQb3pUWGV0ZFdpdlVtM0lSdzl5dnlBR3BtUk1LQWJOQzhEb3Z5M0lqeF9RX3p4QzFXYnVqMjJrN0lXTjhyaDFXamkxY2xDd0tWNy1hczhWQ09GTzlhSW52U3k?oc=5",
+    "data": "10/12/2026",
+    "tipo": "alerta",
+    "gravidade": "leve",
+    "fonte": "Google News",
+    "estado": "Não identificado",
+    "cidade": "Não identificada",
+    "termo_busca": "prevenção escorpiões"
+  },
+  {
+    "id": "aumentodatemperaturasaibacomoevitaracidentescomescorpioesduranteoverao",
+    "titulo": "Aumento da temperatura: saiba como evitar acidentes com escorpiões durante o verão - Portal Engeplus",
+    "descricao": "Aumento da temperatura: saiba como evitar acidentes com escorpiões durante o verão  Portal Engeplus",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY2o4QV9vSjI1TUlGQzI5U055RFo0cGlEU0ZzbkZtd1B4ZUszMDZsYzlnRzB2RnJpaE1RSnBkMndRYXg5WER4TldzYTB2Wm10UGY1bV9BOUJEVzRnY2ZGRGtuTjNSUGFMMmlpdzRSVnRNQW5rWnNFaDRhVUotMUxwTjk1emU2R3VaTWFXQmZ6T0FaMEpYN3lWVUg4MmN5S25nZXpTN3dha2c?oc=5",
+    "data": "10/12/2026",
+    "tipo": "alerta",
+    "gravidade": "moderada",
+    "fonte": "Google News",
+    "estado": "Não identificado",
+    "cidade": "Não identificada",
+    "termo_busca": "prevenção escorpiões"
+  },
+  {
     "id": "aranhaseescorpioesdeterrenodaprefeituradecotiainvademcasasnagranjaviana",
     "titulo": "Aranhas e escorpiões de terreno da Prefeitura de Cotia invadem casas na Granja Viana - Jornal Cotia Agora",
     "descricao": "Aranhas e escorpiões de terreno da Prefeitura de Cotia invadem casas na Granja Viana  Jornal Cotia Agora",
@@ -128,6 +154,19 @@
     "estado": "Não identificado",
     "cidade": "Não identificada",
     "termo_busca": "alerta escorpiões"
+  },
+  {
+    "id": "moradordeminasnovasvoltaacomerescorpioesvivoselancadesafioaquemduvidou",
+    "titulo": "Morador de minas novas volta a comer escorpiões vivos e lança desafio a quem Duvidou - csastudiowebradio.com.br",
+    "descricao": "Morador de minas novas volta a comer escorpiões vivos e lança desafio a quem Duvidou  csastudiowebradio.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2hQR2VJeXlmRGxZbHBkWDZraEN0VmxLbE81SXZ2Ry1IN20yWWFCM0dXa3AtUVhGYTVwZ1lmcldZeTdVWFhkaEV1SzlRYzhQNHY4ZjFSNGdhVjVIMW0tYW1FbXFKWHVfenBFRF9hSjEyU0todVB3cVByLVdKdmU3QWVMYjk2WV9wSTMzTGJ0dUMtODg1Qk1xdFJCMVBlWXQxSWV2MUNBY1o1S1R2bHhyS3NWbk5BSEIzbHdjOTIxODdkRE53Y25XdERZUQ?oc=5",
+    "data": "05/12/2026",
+    "tipo": "alerta",
+    "gravidade": "leve",
+    "fonte": "Google News",
+    "estado": "Não identificado",
+    "cidade": "Não identificada",
+    "termo_busca": "escorpiões prefeitura municipal"
   },
   {
     "id": "vigilanciasanitariaeepidemiologicademontealtorecebecapacitacaosobredengueecontroledeescorpioes",
